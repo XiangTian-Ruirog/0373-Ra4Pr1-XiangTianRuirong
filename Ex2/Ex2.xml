@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE alumne SYSTEM "alumne.dtd">
+<alumne id="A001" tipus="presencial">
+  <nom>Maria</nom>
+  <cognom>García López</cognom>
+  <telefon>600123456</telefon>
+  <email>maria.garcia@exemple.cat</email>
+  <modul>Llenguatge de marques</modul>
+  <modul>Bases de dades</modul>
+  <modul>Programació</modul>
+</alumne>
